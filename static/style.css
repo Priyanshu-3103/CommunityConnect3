@@ -1,0 +1,58 @@
+:root {
+  --bg: #f7f7fb;
+  --card: #ffffff;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --primary: #2563eb;
+  --danger: #dc2626;
+  --border: #e5e7eb;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0; padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+.nav {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 14px 20px; background: var(--card); border-bottom: 1px solid var(--border);
+  position: sticky; top: 0; z-index: 10;
+}
+.brand { font-weight: 700; }
+.container { padding: 20px; max-width: 1200px; margin: 0 auto; }
+.flash { margin-bottom: 16px; }
+.flash-item { background: #ecfeff; border: 1px solid #06b6d4; color: #0e7490; padding: 10px; border-radius: 6px; margin: 6px 0; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 18px;
+}
+.card {
+  background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+  padding: 18px; box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+}
+h1, h2 { margin-top: 0; }
+label { display:block; margin: 8px 0 6px; font-size: 14px; }
+input, textarea, select, button {
+  width: 100%; padding: 10px; border: 1px solid var(--border); border-radius: 8px;
+  font-size: 14px; outline: none;
+}
+textarea { min-height: 90px; }
+button { background: var(--primary); color: white; border: none; cursor: pointer; margin-top: 10px; }
+button:hover { opacity: 0.95; }
+button.danger { background: var(--danger); }
+
+.row { display: flex; gap: 14px; align-items: center; }
+.row label { display:flex; align-items:center; gap:8px; margin: 0; }
+.emergency { color: var(--danger); font-weight: 600; }
+
+.chips { display:flex; flex-wrap: wrap; gap: 8px; }
+.chip {
+  background:#eef2ff; border:1px solid #c7d2fe; padding:6px 10px; border-radius:20px; cursor:pointer;
+}
+table { width: 100%; border-collapse: collapse; }
+th, td { border-bottom: 1px solid var(--border); padding: 8px; text-align: left; }
+.muted { color: var(--muted); font-size: 13px; margin-top: 8px; }
